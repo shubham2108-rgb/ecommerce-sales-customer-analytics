@@ -161,3 +161,8 @@ pip install -r requirements.txt
 **Shubham Kaushik**
 
 [GitHub Repository](https://github.com/shubham2108-rgb/ecommerce-sales-customer-analytics)
+
+## Power BI Dashboard Preview
+
+![Dashboard Overview](reports/dashboard_overview.png)
+
